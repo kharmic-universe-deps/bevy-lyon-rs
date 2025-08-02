@@ -10,7 +10,7 @@ use crate::entity::Path;
 /// # Implementation example
 ///
 /// ```
-/// use bevy_prototype_lyon::geometry::Geometry;
+/// use bevy_lyon::geometry::Geometry;
 /// use lyon_tessellation::{
 ///     math::{Box2D, Point, Size},
 ///     path::{path::Builder, traits::PathBuilder, Path, Winding},
@@ -65,7 +65,7 @@ impl GeometryBuilder {
     ///
     /// ```
     /// # use bevy::prelude::*;
-    /// # use bevy_prototype_lyon::prelude::*;
+    /// # use bevy_lyon::prelude::*;
     /// # use bevy::color::palettes;
     /// #
     /// fn my_system(mut commands: Commands) {
@@ -107,7 +107,7 @@ impl GeometryBuilder {
     ///
     /// ```
     /// # use bevy::prelude::*;
-    /// # use bevy_prototype_lyon::prelude::*;
+    /// # use bevy_lyon::prelude::*;
     /// # use bevy::color::palettes;
     /// #
     /// fn my_system(mut commands: Commands) {

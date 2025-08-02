@@ -32,13 +32,13 @@ impl ShapePath {
     ///
     /// ```
     /// # use bevy::prelude::*;
-    /// # use bevy_prototype_lyon::prelude::{RegularPolygon, *};
+    /// # use bevy_lyon::prelude::{RegularPolygon, *};
     /// #
     /// # #[derive(Component)]
     /// # struct Player;
     /// #
     /// fn my_system(mut query: Query<&mut Path, With<Player>>) {
-    ///     let mut path = query.single_mut();
+    ///     let mut path = query.single_mut().unwrap();
     ///
     ///     let square = shapes::Rectangle {
     ///         extents: Vec2::splat(50.0),
@@ -73,13 +73,13 @@ impl ShapePath {
     ///
     /// ```
     /// # use bevy::prelude::*;
-    /// # use bevy_prototype_lyon::prelude::{RegularPolygon, *};
+    /// # use bevy_lyon::prelude::{RegularPolygon, *};
     /// #
     /// # #[derive(Component)]
     /// # struct Player;
     /// #
     /// fn my_system(mut query: Query<&mut Path, With<Player>>) {
-    ///     let mut path = query.single_mut();
+    ///     let mut path = query.single_mut().unwrap();
     ///
     ///     let triangle = RegularPolygon {
     ///         sides: 3,

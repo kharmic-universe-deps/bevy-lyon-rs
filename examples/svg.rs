@@ -1,5 +1,5 @@
 use bevy::prelude::*;
-use bevy_prototype_lyon::prelude::*;
+use bevy_lyon::prelude::*;
 
 fn main() {
     App::new()
